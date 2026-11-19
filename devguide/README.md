@@ -1,5 +1,8 @@
 # MolSys-AI Development Guide
 
+[Issue tracking](ISSUE_TRACKING.md) records the internal tracker,
+GitHub issue mappings and recovery status.
+
 ## Current project boundary
 
 - `molsys-ai` — umbrella architecture and cross-repository coordination;
